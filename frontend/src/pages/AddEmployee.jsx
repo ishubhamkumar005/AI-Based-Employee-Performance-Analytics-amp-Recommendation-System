@@ -29,7 +29,7 @@ const AddEmployee = () => {
                 experience: Number(experience)
             };
             
-            await axios.post('http://localhost:5000/api/employees', employeeData, config);
+            await axios.post('https://ai-based-employee-performance-analytics-muks.onrender.com/api/employees', employeeData, config);
             navigate('/');
         } catch (error) {
             setError(error.response?.data?.message || 'Failed to add employee');

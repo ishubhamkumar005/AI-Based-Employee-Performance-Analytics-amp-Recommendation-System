@@ -25,7 +25,7 @@ const AIRecommendation = () => {
     const fetchAIRecommendation = async () => {
         try {
             const config = { headers: { Authorization: `Bearer ${user.token}` } };
-            const { data } = await axios.post('http://localhost:5000/api/ai/recommend', { employee }, config);
+            const { data } = await axios.post('https://ai-based-employee-performance-analytics-muks.onrender.com/api/ai/recommend', { employee }, config);
             setAiData(data);
             setLoading(false);
         } catch (err) {

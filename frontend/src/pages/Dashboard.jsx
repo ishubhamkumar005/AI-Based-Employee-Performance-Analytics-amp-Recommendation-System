@@ -17,8 +17,8 @@ const Dashboard = () => {
         try {
             const config = { headers: { Authorization: `Bearer ${user.token}` } };
             const url = searchQuery 
-                ? `http://localhost:5000/api/employees/search?department=${searchQuery}`
-                : `http://localhost:5000/api/employees`;
+                ? `https://ai-based-employee-performance-analytics-muks.onrender.com/api/employees/search?department=${searchQuery}`
+                : `https://ai-based-employee-performance-analytics-muks.onrender.com/api/employees`;
             const { data } = await axios.get(url, config);
             setEmployees(data);
             setLoading(false);
